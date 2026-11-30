@@ -1,4 +1,5 @@
 import Arrays from "./Arrays";
+import CSSProperties from "./CssProperties";
 import TypeProps from "./TypeProps";
 import UnionTypes from "./UnionTypes";
 
@@ -13,6 +14,8 @@ function Page() {
       <UnionTypes />
       <br />
       <Arrays />
+      <br />
+      <CSSProperties />
     </>
   );
 }

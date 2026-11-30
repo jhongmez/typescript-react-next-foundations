@@ -25,7 +25,7 @@ function Button({text}: ButtonProps) {
 function TypeProps() {
 	return (
 		<>
-			<Button text="Tipado de Props" />
+			<Button text="Type Props" />
 		</>
 	)
 }
