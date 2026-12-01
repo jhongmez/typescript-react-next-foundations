@@ -2,6 +2,7 @@ import Arrays from "./Arrays";
 import CSSProperties from "./CssProperties";
 import ReactNode from "./ReactNode";
 import RecordType from "./RecordType";
+import Setters from "./Setters";
 import TypeFunctions from "./TypeFunctions";
 import TypeProps from "./TypeProps";
 import UnionTypes from "./UnionTypes";
@@ -25,6 +26,8 @@ function Page() {
       <TypeFunctions />
       <br />
       <ReactNode />
+      <br />
+      <Setters />
     </>
   );
 }
