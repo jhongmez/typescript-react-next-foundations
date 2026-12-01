@@ -1,5 +1,6 @@
 import Arrays from "./Arrays";
 import CSSProperties from "./CssProperties";
+import ReactNode from "./ReactNode";
 import RecordType from "./RecordType";
 import TypeFunctions from "./TypeFunctions";
 import TypeProps from "./TypeProps";
@@ -22,6 +23,8 @@ function Page() {
       <RecordType />
       <br />
       <TypeFunctions />
+      <br />
+      <ReactNode />
     </>
   );
 }
