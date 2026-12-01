@@ -1,6 +1,7 @@
 import Arrays from "./Arrays";
 import CSSProperties from "./CssProperties";
 import RecordType from "./RecordType";
+import TypeFunctions from "./TypeFunctions";
 import TypeProps from "./TypeProps";
 import UnionTypes from "./UnionTypes";
 
@@ -19,6 +20,8 @@ function Page() {
       <CSSProperties />
       <br />
       <RecordType />
+      <br />
+      <TypeFunctions />
     </>
   );
 }
