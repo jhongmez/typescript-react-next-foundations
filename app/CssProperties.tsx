@@ -12,7 +12,8 @@ function CSSProperties() {
     return (
         <Button style={{
             backgroundColor: "yellow",
-            color: "black"
+            color: "black",
+            padding: "20px 40px"
         }}/>
     );
 }
